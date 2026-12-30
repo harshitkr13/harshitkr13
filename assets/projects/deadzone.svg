@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMid slice">
+<defs>
+<pattern id="ribs" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M2 0v10" stroke="#738077" stroke-width="3" opacity=".32"/></pattern>
+<pattern id="stripe" width="58" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-32)"><path fill="#b99150" d="M0 0h25v20H0z"/></pattern>
+</defs>
+<path fill="#353d3b" d="M0 0h1440v900H0z"/>
+<circle cx="1130" cy="262" r="155" fill="#b09060"/>
+<path fill="#505854" d="M0 495l240-90 180 56 230-81 161 36 190-78 130 44 140-70 169 56v240H0z"/>
+<g fill="#38403d"><path d="M400 525v-82h110v40h98v-81l52-15 64 20v79h100v-50h142v89zM1250 469v-82h96v-51h94v170z"/>
+<path d="M726 493l11-230h13l10 230zm54 0 8-174h12l9 174z"/></g>
+<g fill="#222b2a" stroke="#222b2a" stroke-linejoin="round"><path d="M938 553l47-302 28-12-39 320zm109 3-53-305 20-4 75 309z"/>
+<path d="M816 259l393-114 10 19-389 120z"/><path fill="none" stroke-width="5" d="M812 261l-6-21 401-117 12 41m-388 93 12-28 23 16 14-28 25 16 15-28 26 14 14-27 25 15 13-25 26 12 15-27 27 14 12-26 25 14 17-26 28 12 14-27 24 12"/>
+<path stroke-width="2" d="M1184 169v140m10-142v142m-12 0h14l-7 11z"/><path d="M943 249v-29l54-16 13 26-24 20z"/>
+<path fill="none" stroke-width="7" d="M977 337l43-39-48 77 66 42-77 51 88 57"/></g>
+<path fill="#232c2b" d="M0 582l1440-110v428H0z"/>
+<path fill="#414943" d="M773 513l253-22 414 157v252h-176z"/>
+<g fill="#687267"><path d="M795 471l116-21 71 18-121 25z"/><path fill="#464e47" d="M795 471l66 22v52l-66-26z"/><path fill="#555e54" d="M861 493l121-25v50l-121 27z"/></g>
+<g><path fill="#717568" d="M1042 479l219-59 131 31-229 72z"/><path fill="#484f49" d="M1042 479l121 44v79l-121-49z"/><path fill="#313a38" d="M1163 523l229-72v76l-229 75z"/><path fill="url(#ribs)" d="M1163 523l229-72v76l-229 75z"/></g>
+<path fill="#ad904f" d="M918 559l9-1 374 342h-23zM1000 549l6-1 434 302v9z"/>
+<path fill="#171e1e" d="M0 713l584-83 285 270H0zm965 187 475-130v130z"/>
+<path fill="url(#stripe)" d="M1089 844l351-104v20l-329 100z"/>
+</svg>
+
